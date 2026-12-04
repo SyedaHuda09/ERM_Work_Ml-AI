@@ -60,7 +60,7 @@ ERM_Work_Ml-AI/
 └── README.md
 ```
 
-## Next steps
+## Optional deep-learning example\n\nThe `deep_learning_demo/` folder contains a separate PyTorch MLP training example on generated data. Install its optional dependency from that folder and follow its README. It is intentionally separate from the scikit-learn baseline.\n\n## Next steps
 
 - Add cross-validation and calibration analysis
 - Compare Logistic Regression and tree-based baselines
